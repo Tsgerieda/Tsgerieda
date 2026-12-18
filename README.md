@@ -1,7 +1,7 @@
 
 # Hello, I'm Tsgerieda! 👋
 
-🎓 Computer Science Student
+🎓 🎓 Third-Year Computer Science Student at Axum University
 
 💻 Aspiring Software Developer
 
